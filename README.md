@@ -23,6 +23,11 @@ Sou bacharel em Ciência da Computação pelo UniCEUB, com certificações AWS A
 
 > Boa parte do meu trabalho fica em repositórios privados, da empresa ou da equipe. Aqui vai um resumo, e explico as decisões técnicas com prazer numa conversa.
 
+### [Radar de Vagas](https://github.com/GabrielMJS/radar-de-vagas) · código aberto
+Rotina que coleta vagas de tecnologia em várias fontes, dá uma nota para cada uma conforme um perfil configurável e organiza o resultado numa planilha. Se uma fonte falha, as outras seguem. Tem testes automatizados e CI em Windows e Linux.
+
+`Python` `SQLite` `APIs REST` `Web scraping` `GitHub Actions`
+
 ### Passo a Passo · comunicação alternativa para pessoas não verbais
 App mobile 100% offline-first, com síntese de voz e um motor de frases que sugere o próximo pictograma. Banco local cifrado, PIN com biometria e dashboard web para acompanhar a evolução do paciente. Projeto em equipe de 4 no UniCEUB.
 
